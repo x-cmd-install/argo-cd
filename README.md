@@ -14,23 +14,23 @@ x install argo-cd
 
 ## Code insight
 
-Total: **1,145,696** lines of code across **4256** files in the top 5 languages.
+Total: **1,146,429** lines of code across **4260** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 480,531 | 33,993 | 45,541 | 1115 |
-| Yaml | 375,705 | 2,157 | 3,496 | 2751 |
+| Go | 481,133 | 34,434 | 45,606 | 1115 |
+| Yaml | 375,837 | 2,162 | 3,497 | 2755 |
 | Html | 184,013 | 1,324 | 41,494 | 32 |
 | Tsx | 40,360 | 1,012 | 3,845 | 276 |
 | Json | 28,711 | 0 | 12 | 82 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8.9 / 10**
+Overall score: **8.8 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 33 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 40 existing vulnerabilities detected
 
 ## Source
 
@@ -40,44 +40,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.6.3` (2026-11-24)
-- **Last commit**: 2026-12-01
+- **Latest**: `v3.6.4` (2026-12-02)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 24,731 · **Forks**: 8,134 · **Open issues**: 10,988 · **Contributors**: 2,124
+- **Stars**: 24,738 · **Forks**: 8,143 · **Open issues**: 10,993 · **Contributors**: 2,129
 
 ## Totals (cumulative)
 
-- **Releases**: 606 · **Merged PRs**: 13515 · **Open PRs**: 951 · **Closed issues**: 7416 · **Open issues**: 3572 · **Commits**: 12137
+- **Releases**: 609 · **Merged PRs**: 13544 · **Open PRs**: 954 · **Closed issues**: 7428 · **Open issues**: 3565 · **Commits**: 12151
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 11 | 360 | 157 | 63 | 93 | 302 |
-| last60d | 2026-10-02 | 24 | 807 | 242 | 127 | 155 | 623 |
-| 90d | 2026-09-02 | 27 | 1057 | 300 | 181 | 202 | 856 |
-| last180d | 2026-06-04 | 41 | 1790 | 447 | 330 | 346 | 1583 |
-| 360d | 2025-12-06 | 88 | 3205 | 617 | 669 | 570 | 2813 |
-| last720d | 2024-12-11 | 100 | 5299 | 766 | 1418 | 1078 | 4201 |
+| 30d | 2026-11-02 | 14 | 361 | 152 | 66 | 92 | 318 |
+| last60d | 2026-10-03 | 27 | 828 | 239 | 124 | 155 | 639 |
+| 90d | 2026-09-03 | 30 | 1072 | 298 | 181 | 203 | 872 |
+| last180d | 2026-06-05 | 44 | 1813 | 450 | 331 | 347 | 1599 |
+| 360d | 2025-12-07 | 91 | 3233 | 620 | 673 | 571 | 2829 |
+| last720d | 2024-12-12 | 100 | 5319 | 769 | 1419 | 1075 | 4206 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [argocd-cli.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-cli.intoto.jsonl) | 23.4 KiB | `other` |
-| [argocd-darwin-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-darwin-amd64) | 261.7 MiB | `native/darwin/x64` |
-| [argocd-darwin-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-darwin-arm64) | 250.3 MiB | `native/darwin/arm64` |
-| [argocd-linux-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-linux-amd64) | 254.9 MiB | `native/linux/x64` |
-| [argocd-linux-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-linux-arm64) | 241.5 MiB | `native/linux/arm64` |
-| [argocd-linux-ppc64le](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-linux-ppc64le) | 250.5 MiB | `other` |
-| [argocd-linux-s390x](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-linux-s390x) | 258.1 MiB | `other` |
-| [argocd-sbom.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-sbom.intoto.jsonl) | 22.5 KiB | `other` |
-| [argocd-windows-amd64.exe](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/argocd-windows-amd64.exe) | 257.1 MiB | `native/win/x64` |
-| [cli_checksums.txt](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/cli_checksums.txt) | 605 B | `other` |
-| [sbom.tar.gz](https://github.com/argoproj/argo-cd/releases/download/v3.6.3/sbom.tar.gz) | 123.1 KiB | `native/unknown` |
+| [argocd-cli.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-cli.intoto.jsonl) | 23.5 KiB | `other` |
+| [argocd-darwin-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-amd64) | 259.5 MiB | `native/darwin/x64` |
+| [argocd-darwin-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-arm64) | 248.1 MiB | `native/darwin/arm64` |
+| [argocd-linux-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-amd64) | 252.7 MiB | `native/linux/x64` |
+| [argocd-linux-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-arm64) | 239.3 MiB | `native/linux/arm64` |
+| [argocd-linux-ppc64le](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-ppc64le) | 248.3 MiB | `other` |
+| [argocd-linux-s390x](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-s390x) | 255.9 MiB | `other` |
+| [argocd-sbom.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-sbom.intoto.jsonl) | 22.6 KiB | `other` |
+| [argocd-windows-amd64.exe](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-windows-amd64.exe) | 254.9 MiB | `native/win/x64` |
+| [cli_checksums.txt](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/cli_checksums.txt) | 605 B | `other` |
+| [sbom.tar.gz](https://github.com/argoproj/argo-cd/releases/download/v3.6.4/sbom.tar.gz) | 123.2 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for argo-cd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:50:47Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:30:37Z._
