@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 24083,
       "digest": "sha256:1eb76f6242be8d13dd2ae9ba9e8a8e8e97479fb46e3f977f4e1287e0f9a8262f",
-      "download_count": 130,
+      "download_count": 383,
       "created_at": "2026-12-02T02:45:47Z",
       "updated_at": "2026-12-02T02:45:47Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-cli.intoto.jsonl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 272091664,
       "digest": "sha256:fb3fb88f245b08bb08881fdfe44c94baad2397a671e8812cdb9c5dea119aad2a",
-      "download_count": 20,
+      "download_count": 67,
       "created_at": "2026-12-02T02:44:40Z",
       "updated_at": "2026-12-02T02:44:50Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 260143106,
       "digest": "sha256:775f85e403a5081f1b78d4e46970d40e61a5566255aba201634a1ad86ce921e0",
-      "download_count": 81,
+      "download_count": 340,
       "created_at": "2026-12-02T02:44:40Z",
       "updated_at": "2026-12-02T02:44:51Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 264974417,
       "digest": "sha256:918edd91b3e2d5444fc0c682336707cf3fd9eca73bb80a95b890a46494ebef7c",
-      "download_count": 17103,
+      "download_count": 39245,
       "created_at": "2026-12-02T02:44:52Z",
       "updated_at": "2026-12-02T02:45:00Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 250913360,
       "digest": "sha256:805dc42b103d5cd5d065d7740d106c04a0bc1f29b14b3413236068a6107ee7fb",
-      "download_count": 2335,
+      "download_count": 5337,
       "created_at": "2026-12-02T02:44:40Z",
       "updated_at": "2026-12-02T02:44:51Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 260315539,
       "digest": "sha256:205c083efb62400c6a78a1ace9d56d6f88812cca9e2a32a3ef36025176690b06",
-      "download_count": 7,
+      "download_count": 25,
       "created_at": "2026-12-02T02:44:40Z",
       "updated_at": "2026-12-02T02:44:51Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-ppc64le"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 268331302,
       "digest": "sha256:303d681b5b7edcbbe1395bbabbe62fcbca7b19ced3de2ee8d908675d91e5649c",
-      "download_count": 8,
+      "download_count": 24,
       "created_at": "2026-12-02T02:44:51Z",
       "updated_at": "2026-12-02T02:45:05Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-linux-s390x"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 23143,
       "digest": "sha256:6453e44e2969964bb137df0f664058de6a5c5d793339248f9d69127ac5082377",
-      "download_count": 12,
+      "download_count": 31,
       "created_at": "2026-12-02T02:49:15Z",
       "updated_at": "2026-12-02T02:49:15Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-sbom.intoto.jsonl"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 267242496,
       "digest": "sha256:e9d7b1177aae4f15debcebaeb6b0d9f089d8cb2f70fbf3ef63260f6d48bbc30a",
-      "download_count": 246,
+      "download_count": 673,
       "created_at": "2026-12-02T02:44:52Z",
       "updated_at": "2026-12-02T02:45:01Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-windows-amd64.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 605,
       "digest": "sha256:5831e0237e9aa0ad9e8aaae8f98b528f1c76269583ea158c5c2ed5cc4e59a6e3",
-      "download_count": 479,
+      "download_count": 1051,
       "created_at": "2026-12-02T02:44:52Z",
       "updated_at": "2026-12-02T02:44:52Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/cli_checksums.txt"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 126183,
       "digest": "sha256:596d7361cff7581f430ed6b2608a54e2cf9d70bfced83c0a913d2eca4bf9e290",
-      "download_count": 14,
+      "download_count": 38,
       "created_at": "2026-12-02T02:48:33Z",
       "updated_at": "2026-12-02T02:48:33Z",
       "browser_download_url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.4/sbom.tar.gz"
