@@ -14,15 +14,15 @@ x install argo-cd
 
 ## Code insight
 
-Total: **1,631,340** lines of code across **4345** files in the top 5 languages.
+Total: **1,643,917** lines of code across **4392** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 625,090 | 1,478 | 92,638 | 32 |
-| Go | 494,510 | 36,118 | 46,989 | 1136 |
-| Yaml | 404,954 | 2,843 | 4,059 | 2814 |
-| Tsx | 41,134 | 1,040 | 3,969 | 281 |
-| Json | 28,803 | 0 | 12 | 82 |
+| Go | 504,288 | 37,471 | 47,853 | 1138 |
+| Yaml | 406,722 | 2,856 | 4,069 | 2856 |
+| Tsx | 41,647 | 1,073 | 4,059 | 284 |
+| Json | 28,936 | 0 | 12 | 82 |
 
 ## OpenSSF Scorecard
 
@@ -40,44 +40,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.6.6` (2026-12-10)
-- **Last commit**: 2026-12-14
+- **Latest**: `v3.4.19` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 24,816 · **Forks**: 8,193 · **Open issues**: 11,055 · **Contributors**: 2,145
+- **Stars**: 24,821 · **Forks**: 8,153 · **Open issues**: 11,059 · **Contributors**: 2,153
 
 ## Totals (cumulative)
 
-- **Releases**: 612 · **Merged PRs**: 13719 · **Open PRs**: 969 · **Closed issues**: 7475 · **Open issues**: 3580 · **Commits**: 12275
+- **Releases**: 615 · **Merged PRs**: 13762 · **Open PRs**: 955 · **Closed issues**: 7490 · **Open issues**: 3569 · **Commits**: 12310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 12 | 396 | 150 | 53 | 93 | 374 |
-| last60d | 2026-10-15 | 23 | 837 | 261 | 128 | 173 | 696 |
-| 90d | 2026-09-15 | 31 | 1146 | 315 | 181 | 218 | 945 |
-| last180d | 2026-06-17 | 46 | 1877 | 470 | 343 | 370 | 1661 |
-| 360d | 2025-12-19 | 91 | 3278 | 637 | 684 | 574 | 2910 |
-| last720d | 2024-12-24 | 100 | 5409 | 790 | 1439 | 1083 | 4253 |
+| 30d | 2026-11-15 | 15 | 421 | 150 | 57 | 91 | 424 |
+| last60d | 2026-10-16 | 25 | 865 | 256 | 136 | 167 | 746 |
+| 90d | 2026-09-16 | 34 | 1170 | 307 | 187 | 210 | 995 |
+| last180d | 2026-06-18 | 49 | 1896 | 459 | 349 | 365 | 1711 |
+| 360d | 2025-12-20 | 93 | 3318 | 624 | 692 | 569 | 2960 |
+| last720d | 2024-12-25 | 100 | 5450 | 776 | 1449 | 1076 | 4287 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [argocd-cli.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-cli.intoto.jsonl) | 23.6 KiB | `other` |
-| [argocd-darwin-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-darwin-amd64) | 259.5 MiB | `native/darwin/x64` |
-| [argocd-darwin-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-darwin-arm64) | 248.2 MiB | `native/darwin/arm64` |
-| [argocd-linux-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-linux-amd64) | 252.8 MiB | `native/linux/x64` |
-| [argocd-linux-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-linux-arm64) | 239.3 MiB | `native/linux/arm64` |
-| [argocd-linux-ppc64le](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-linux-ppc64le) | 248.3 MiB | `other` |
-| [argocd-linux-s390x](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-linux-s390x) | 256.0 MiB | `other` |
-| [argocd-sbom.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-sbom.intoto.jsonl) | 22.7 KiB | `other` |
-| [argocd-windows-amd64.exe](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-windows-amd64.exe) | 254.9 MiB | `native/win/x64` |
-| [cli_checksums.txt](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/cli_checksums.txt) | 605 B | `other` |
-| [sbom.tar.gz](https://github.com/argoproj/argo-cd/releases/download/v3.6.6/sbom.tar.gz) | 123.2 KiB | `native/unknown` |
+| [argocd-cli.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-cli.intoto.jsonl) | 23.0 KiB | `other` |
+| [argocd-darwin-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-darwin-amd64) | 259.5 MiB | `native/darwin/x64` |
+| [argocd-darwin-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-darwin-arm64) | 248.2 MiB | `native/darwin/arm64` |
+| [argocd-linux-amd64](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-amd64) | 252.8 MiB | `native/linux/x64` |
+| [argocd-linux-arm64](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-arm64) | 239.3 MiB | `native/linux/arm64` |
+| [argocd-linux-ppc64le](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-ppc64le) | 248.3 MiB | `other` |
+| [argocd-linux-s390x](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-s390x) | 256.0 MiB | `other` |
+| [argocd-sbom.intoto.jsonl](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-sbom.intoto.jsonl) | 21.9 KiB | `other` |
+| [argocd-windows-amd64.exe](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-windows-amd64.exe) | 254.9 MiB | `native/win/x64` |
+| [cli_checksums.txt](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/cli_checksums.txt) | 605 B | `other` |
+| [sbom.tar.gz](https://github.com/argoproj/argo-cd/releases/download/v3.6.7/sbom.tar.gz) | 123.9 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for argo-cd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:23:32Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:44:02Z._
