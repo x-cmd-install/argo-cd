@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.0-rc1` (2026-12-15)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 24,847 · **Forks**: 8,162 · **Open issues**: 11,078 · **Contributors**: 2,160
+- **Stars**: 24,850 · **Forks**: 8,162 · **Open issues**: 11,081 · **Contributors**: 2,160
 
 ## Totals (cumulative)
 
-- **Releases**: 616 · **Merged PRs**: 13806 · **Open PRs**: 953 · **Closed issues**: 7507 · **Open issues**: 3571 · **Commits**: 12341
+- **Releases**: 616 · **Merged PRs**: 13810 · **Open PRs**: 953 · **Closed issues**: 7507 · **Open issues**: 3574 · **Commits**: 12345
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 13 | 429 | 146 | 50 | 91 | 463 |
-| last60d | 2026-10-20 | 26 | 879 | 242 | 136 | 169 | 785 |
-| 90d | 2026-09-20 | 34 | 1195 | 302 | 194 | 218 | 1034 |
-| last180d | 2026-06-22 | 48 | 1921 | 457 | 351 | 369 | 1750 |
-| 360d | 2025-12-24 | 94 | 3339 | 619 | 696 | 576 | 2999 |
-| last720d | 2024-12-29 | 100 | 5491 | 774 | 1456 | 1081 | 4314 |
+| 30d | 2026-11-20 | 13 | 409 | 140 | 48 | 88 | 355 |
+| last60d | 2026-10-21 | 24 | 871 | 237 | 134 | 170 | 710 |
+| 90d | 2026-09-21 | 34 | 1182 | 301 | 188 | 219 | 993 |
+| last180d | 2026-06-23 | 48 | 1916 | 457 | 349 | 371 | 1698 |
+| 360d | 2025-12-25 | 92 | 3342 | 618 | 694 | 579 | 2997 |
+| last720d | 2024-12-30 | 100 | 5491 | 774 | 1455 | 1083 | 4317 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for argo-cd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:29:20Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:19:39Z._
