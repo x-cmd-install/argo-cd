@@ -30,7 +30,7 @@ Overall score: **8.8 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 43 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 44 existing vulnerabilities detected
 
 ## Source
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.0-rc1` (2026-12-15)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 24,879 · **Forks**: 8,180 · **Open issues**: 11,097 · **Contributors**: 2,162
+- **Stars**: 24,907 · **Forks**: 8,189 · **Open issues**: 11,099 · **Contributors**: 2,163
 
 ## Totals (cumulative)
 
-- **Releases**: 616 · **Merged PRs**: 13834 · **Open PRs**: 967 · **Closed issues**: 7515 · **Open issues**: 3582 · **Commits**: 12367
+- **Releases**: 616 · **Merged PRs**: 13838 · **Open PRs**: 970 · **Closed issues**: 7517 · **Open issues**: 3582 · **Commits**: 12371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 13 | 420 | 151 | 48 | 98 | 381 |
-| last60d | 2026-10-23 | 21 | 834 | 251 | 126 | 173 | 736 |
-| 90d | 2026-09-23 | 34 | 1183 | 313 | 190 | 230 | 1019 |
-| last180d | 2026-06-25 | 48 | 1914 | 470 | 348 | 381 | 1724 |
-| 360d | 2025-12-27 | 92 | 3364 | 632 | 698 | 589 | 3023 |
-| last720d | 2025-01-01 | 100 | 5511 | 789 | 1458 | 1094 | 4330 |
+| 30d | 2026-11-23 | 13 | 388 | 148 | 43 | 97 | 385 |
+| last60d | 2026-10-24 | 21 | 828 | 250 | 125 | 175 | 740 |
+| 90d | 2026-09-24 | 34 | 1178 | 316 | 190 | 230 | 1023 |
+| last180d | 2026-06-26 | 48 | 1903 | 471 | 346 | 381 | 1728 |
+| 360d | 2025-12-28 | 92 | 3366 | 634 | 700 | 589 | 3027 |
+| last720d | 2025-01-02 | 100 | 5511 | 791 | 1460 | 1094 | 4333 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for argo-cd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:25:46Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:32:22Z._
