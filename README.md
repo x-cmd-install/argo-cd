@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 24,947 · **Forks**: 8,185 · **Open issues**: 11,129 · **Contributors**: 2,171
+- **Stars**: 24,939 · **Forks**: 8,185 · **Open issues**: 11,134 · **Contributors**: 2,171
 
 ## Totals (cumulative)
 
-- **Releases**: 616 · **Merged PRs**: 13883 · **Open PRs**: 999 · **Closed issues**: 7533 · **Open issues**: 3596 · **Commits**: 12406
+- **Releases**: 616 · **Merged PRs**: 13883 · **Open PRs**: 1007 · **Closed issues**: 7534 · **Open issues**: 3600 · **Commits**: 12406
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 10 | 352 | 158 | 49 | 97 | 335 |
-| last60d | 2026-10-30 | 21 | 710 | 269 | 127 | 172 | 681 |
-| 90d | 2026-09-30 | 34 | 1179 | 337 | 196 | 236 | 1021 |
-| last180d | 2026-07-02 | 47 | 1916 | 490 | 356 | 386 | 1727 |
-| 360d | 2026-01-03 | 91 | 3395 | 661 | 709 | 599 | 3027 |
-| last720d | 2025-01-08 | 100 | 5507 | 820 | 1462 | 1106 | 4327 |
+| 30d | 2026-11-30 | 10 | 317 | 160 | 48 | 101 | 335 |
+| last60d | 2026-10-31 | 21 | 706 | 273 | 128 | 175 | 681 |
+| 90d | 2026-10-01 | 34 | 1164 | 343 | 195 | 237 | 1021 |
+| last180d | 2026-07-03 | 47 | 1909 | 497 | 356 | 388 | 1727 |
+| 360d | 2026-01-04 | 91 | 3393 | 669 | 709 | 603 | 3027 |
+| last720d | 2025-01-09 | 100 | 5502 | 828 | 1457 | 1109 | 4321 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for argo-cd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:25:18Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:51:40Z._
