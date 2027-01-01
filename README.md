@@ -14,13 +14,13 @@ x install argo-cd
 
 ## Code insight
 
-Total: **1,900,065** lines of code across **4476** files in the top 5 languages.
+Total: **1,900,033** lines of code across **4476** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Html | 873,775 | 1,785 | 125,145 | 39 |
-| Go | 509,073 | 37,716 | 48,312 | 1138 |
-| Yaml | 408,308 | 2,859 | 4,068 | 2922 |
+| Html | 873,621 | 1,782 | 125,091 | 39 |
+| Go | 509,207 | 37,716 | 48,322 | 1138 |
+| Yaml | 408,296 | 2,859 | 4,066 | 2922 |
 | Tsx | 42,474 | 1,104 | 4,208 | 295 |
 | Json | 28,936 | 0 | 12 | 82 |
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.0-rc1` (2026-12-15)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 24,941 · **Forks**: 8,187 · **Open issues**: 11,139 · **Contributors**: 2,177
+- **Stars**: 24,943 · **Forks**: 8,193 · **Open issues**: 11,160 · **Contributors**: 2,179
 
 ## Totals (cumulative)
 
-- **Releases**: 616 · **Merged PRs**: 13892 · **Open PRs**: 1013 · **Closed issues**: 7539 · **Open issues**: 3600 · **Commits**: 12415
+- **Releases**: 616 · **Merged PRs**: 13900 · **Open PRs**: 957 · **Closed issues**: 7544 · **Open issues**: 3616 · **Commits**: 12423
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 10 | 307 | 162 | 50 | 100 | 345 |
-| last60d | 2026-11-01 | 21 | 708 | 278 | 132 | 175 | 691 |
-| 90d | 2026-10-02 | 34 | 1167 | 346 | 199 | 234 | 1031 |
-| last180d | 2026-07-04 | 47 | 1917 | 503 | 361 | 388 | 1737 |
-| 360d | 2026-01-05 | 91 | 3390 | 675 | 712 | 602 | 3037 |
-| last720d | 2025-01-10 | 100 | 5507 | 834 | 1456 | 1107 | 4330 |
+| 30d | 2026-12-02 | 8 | 301 | 163 | 52 | 115 | 353 |
+| last60d | 2026-11-02 | 21 | 691 | 271 | 134 | 191 | 699 |
+| 90d | 2026-10-03 | 34 | 1170 | 338 | 196 | 250 | 1039 |
+| last180d | 2026-07-05 | 47 | 1922 | 491 | 363 | 404 | 1745 |
+| 360d | 2026-01-06 | 91 | 3391 | 654 | 711 | 619 | 3045 |
+| last720d | 2025-01-11 | 100 | 5515 | 796 | 1461 | 1123 | 4335 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for argo-cd lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:52:00Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:16:36Z._
